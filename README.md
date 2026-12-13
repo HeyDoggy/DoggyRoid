@@ -3,6 +3,12 @@
 
 # 🐾 DoggyRoid
 
+
+<div align="center">
+  <img src="./DoggyRoidUltra.png" alt="DoggyRoid Banner" width="100%">
+</div>
+
+
 ### Your Phone. Your PC. One Powerful Connection.
 
 ![Version](https://img.shields.io/badge/Version-1.0-orange?style=for-the-badge)
