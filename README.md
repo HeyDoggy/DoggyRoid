@@ -143,8 +143,9 @@ All listed features represent the planned product scope. Advanced functionality 
 
 ### 🚀 COMING SOON
 
+**Built with ❤️ by Amir = Sasaho / JigarTala**
+
+
+*Dream it. Build it. Experience it.*
+
 </div>
-
-Built with ❤️ by Amir = Sasaho / JigarTala
-
-Dream it. Build it. Experience it.
