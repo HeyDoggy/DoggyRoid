@@ -1,23 +1,3 @@
-
-<div align="center">
-
-# 🐾 DoggyRoid
-
-
-<div align="center">
-  <img src="./DoggyRoidUltra.png" alt="DoggyRoid Banner" width="100%">
-</div>
-
-
-### Your Phone. Your PC. One Powerful Connection.
-
-![Version](https://img.shields.io/badge/Version-1.0-orange?style=for-the-badge)
-![Windows](https://img.shields.io/badge/Windows-Portable-0078D6?style=for-the-badge&logo=windows)
-![Android](https://img.shields.io/badge/Android-Supported-3DDC84?style=for-the-badge&logo=android)
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)
-![Release](https://img.shields.io/badge/Release-Coming_Soon-black?style=for-the-badge)
-
-
 <div align="center">
 
 <img src="./DoggyRoidUltra.png" alt="DoggyRoid Banner" width="100%">
